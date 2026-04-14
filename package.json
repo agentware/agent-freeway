@@ -1,0 +1,55 @@
+{
+  "name": "agent-freeway",
+  "version": "0.1.0-alpha.66",
+  "description": "A gateway between your local Claude Code or Codex and any mobile or web app.",
+  "type": "module",
+  "main": "agent-freeway.mjs",
+  "bin": {
+    "agent-freeway": "bin/agent-freeway.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "cc-watcher.mjs",
+    "agent-freeway.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node ./bin/agent-freeway.mjs start",
+    "health": "node ./bin/agent-freeway.mjs health",
+    "dev": "echo 'Configure ~/.agent-freeway/.config, then: npm run start'",
+    "generate:usage-docs": "node scripts/generate-usage-docs.mjs",
+    "verify:public-package": "bash scripts/verify-agent-freeway-public.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentware/agent-freeway.git"
+  },
+  "keywords": [
+    "agent-freeway",
+    "claude-code",
+    "openclaw",
+    "codex",
+    "agent",
+    "telegram",
+    "whatsapp"
+  ],
+  "author": "agentware",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/agentware/agent-freeway/issues"
+  },
+  "homepage": "https://github.com/agentware/agent-freeway#readme",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "openclaw": "^2026.3.13",
+    "ws": "^8.19.0"
+  }
+}

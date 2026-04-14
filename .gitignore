@@ -1,0 +1,11 @@
+node_modules/
+app/node_modules/
+app/ios/Pods/
+.env.local
+.openclaw/
+.codex/
+.vscode/
+*.tgz
+*.zip
+memory/
+.vercel
