@@ -1,0 +1,14 @@
+node_modules/
+app/node_modules/
+app/ios/Pods/
+.env.local
+.expo-token
+.openclaw/
+.codex/
+.vscode/
+*.tgz
+*.zip
+AuthKey_*.p8
+.secrets/
+memory/
+.vercel
